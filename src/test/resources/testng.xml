@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Contact Management Suite">
+    <test name="Functional Tests">
+        <classes>
+            <class name="tests.LoginTests"/>
+            <class name="tests.SignupTests"/>
+            <class name="tests.ContactManagementTests"/>
+            <class name="tests.UITests"/>
+        </classes>
+    </test>
+</suite>
